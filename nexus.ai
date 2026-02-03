@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Nexus</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: radial-gradient(circle at top, #0f2027, #000000);
+            color: #e0e0e0;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3rem;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            color: #a0c4ff;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 15px;
+            background-color: #0b0b0b;
+            border-bottom: 1px solid #1f1f1f;
+        }
+
+        nav a {
+            color: #9ddcff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00eaff;
+        }
+
+        main {
+            padding: 30px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .card {
+            background: #0f0f0f;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            border: 1px solid #1a1a1a;
+            box-shadow: 0 0 20px rgba(0, 234, 255, 0.08);
+        }
+
+        .card h2 {
+            color: #00eaff;
+        }
+
+        .card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .card li {
+            padding: 8px 0;
+        }
+
+        button {
+            background: linear-gradient(90deg, #00eaff, #0077ff);
+            border: none;
+            padding: 12px 25px;
+            color: black;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #0b0b0b;
+            color: #777;
+            border-top: 1px solid #1f1f1f;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>AI Nexus</h1>
+        <p>The Future of Artificial Intelligence</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Features</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <main>
+        <div class="card">
+            <h2>About AI Nexus</h2>
+            <p>
+                AI Nexus is a next-generation platform designed to explore,
+                learn, and interact with artificial intelligence.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Features</h2>
+            <ul>
+                <li>🤖 Intelligent AI Assistance</li>
+                <li>⚡ High-Speed Processing</li>
+                <li>🧠 Advanced Machine Learning</li>
+                <li>🌐 Secure Cloud Integration</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Start Now</h2>
+            <p>Experience the power of dark-themed AI technology.</p>
+            <button>Launch AI</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 AI Nexus. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
